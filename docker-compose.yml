@@ -39,6 +39,14 @@ services:
       - caddy_config:/config
     depends_on:
       - web
+    networks:
+      - default
+      - n8n
+
+networks:
+  n8n:
+    external: true
+    name: n8n_default
 
 volumes:
   pgdata:

@@ -1,3 +1,7 @@
+n8n.lubosnoska.site {
+	reverse_proxy n8n:5678
+}
+
 {$DOMAIN:localhost} {
 	handle /api/* {
 		reverse_proxy web:8000
